@@ -10,15 +10,15 @@
 </head>
 <body><main>
 <h1>Compi. 개인정보처리방침</h1>
-<p class="date">시행일 및 최종 수정일: 2026년 12월 4일</p>
+<p class="date">시행일 및 최종 수정일: 2026년 12월 5일</p>
 <p><a href="#english">English version</a></p>
 <p>UFORIDER(이하 “개발자”)는 Android 앱 Compi.(패키지명 <code>com.uforider.compi</code>)를 제공합니다. 이 방침은 앱에서 어떤 정보를 처리하고, 어디에 보관하며, 사용자가 이를 어떻게 관리할 수 있는지 설명합니다.</p>
 
 <h2>1. 앱에서 처리하는 정보와 목적</h2>
 <ul>
-<li><strong>책과 자료:</strong> 사용자가 입력하거나 가져온 제목, 편집자, 카테고리, 웹 주소, 출처 정보, 본문, 이미지, 번역문, 메모, 표지 및 편집값을 책 제작·편집·열람·내보내기를 위해 기기에 저장합니다.</li>
+<li><strong>책과 자료:</strong> 사용자가 입력하거나 가져온 제목, 편집자, 카테고리, 웹 주소, 출처 정보, 본문, 이미지, 번역문, 타이핑 메모·포스트잇, 펜·형광펜 필기와 좌표, 표지 및 편집값을 책 제작·편집·열람·내보내기를 위해 기기에 저장합니다.</li>
 <li><strong>서재 및 읽기 설정:</strong> 즐겨찾기, 카테고리, 읽던 위치, 확대율 등 이용 설정을 기능 유지에 사용합니다. 기기 언어는 앱 표시 언어와 번역 대상 언어를 정하는 데 사용합니다.</li>
-<li><strong>선택한 파일과 사진:</strong> 사용자가 직접 선택한 책 파일이나 표지 이미지를 가져옵니다. 앨범 전체를 개발자 서버로 업로드하지 않습니다.</li>
+<li><strong>선택한 파일과 사진:</strong> 사용자가 직접 선택한 책 파일, 표지·본문·메모 사진을 가져옵니다. 파일 찾기 기능은 사용자가 허용한 파일·폴더의 이름, 문서 URI와 접근 권한을 기기에 기억해 다시 목록을 표시하고 읽는 데 사용합니다. 기기 전체 파일을 자동 수집하는 기능이 아닙니다. 앨범 전체를 개발자 서버로 업로드하지 않습니다.</li>
 </ul>
 <p>앱 자체 회원가입과 개발자 운영 클라우드 동기화는 제공하지 않습니다. 이 방침은 Google AdMob 보상광고 이용 및 Google Play에서 Compi. Pro를 구매하는 과정의 정보 처리에도 적용됩니다. 개발자는 앱의 서재 내용을 수집·보관하는 서버를 운영하지 않습니다.</p>
 
@@ -26,68 +26,92 @@
 <h3>웹 자료, 이미지 및 영상</h3>
 <p>웹페이지 가져오기, 외부 이미지 표시, 온라인 영상 불러오기 또는 원본 링크 열기 시 해당 웹사이트·콘텐츠 제공자에 직접 연결할 수 있습니다. 이 과정에서 IP 주소, 요청한 주소, 접속 시각, 브라우저·기기 관련 요청 정보 등이 상대 서버에 전달될 수 있습니다. 원격 이미지가 포함된 책은 열람 중에도 네트워크에 접속할 수 있습니다.</p>
 <p>온라인 영상은 사용자가 눌러 불러오며 YouTube, Vimeo, 카카오TV 또는 원본 영상 서버 등 외부 제공자의 정책이 적용됩니다. 삽입 플레이어나 외부 브라우저는 제공자의 쿠키·저장소 등을 사용할 수 있습니다. 앱은 기존 브라우저의 로그인 쿠키나 인증 정보를 가져와 웹 자료 수집에 사용하지 않습니다.</p>
-<h3>Google ML Kit 번역 및 언어 감지</h3>
-<p>번역과 언어 감지의 입력 본문 및 결과는 기기에서 처리되며, ML Kit는 해당 입력과 결과를 Google 서버로 전송하지 않습니다. 언어팩 다운로드·모델 업데이트 등에는 Google 서버 연결이 필요합니다. ML Kit는 성능·사용량 측정 정보를 Google로 전송하며, Google은 API 유지·개선, 문제 해결 및 오용 방지 등에 사용합니다. 이는 개발자가 책 본문을 수집하는 것과는 별개의 SDK 처리입니다.</p>
+<h3>Google 웹 번역</h3>
+<p>사용자가 Google 웹 번역을 선택하고 전송 안내에 동의해 번역을 실행하면, 번역 대상 책·챕터의 제목과 본문 중 번역할 텍스트, 언어 설정이 Google 번역 서버(<code>translate.googleapis.com</code>)로 직접 전송됩니다. 요청 과정에서 IP 주소와 통신 관련 정보도 Google에 전달될 수 있습니다. 요청은 HTTPS를 사용하며 텍스트가 요청 URL의 매개변수에 포함될 수 있습니다. 수신 서비스의 서버·통신 기록 등에 해당 정보가 남을 가능성이 있으므로 개인정보·민감정보·비밀정보가 포함된 자료는 전송 전에 확인하세요.</p>
+<p>이 방식은 기기 내 번역과 다르며 인터넷 연결이 필요합니다. 앱은 웹 번역 전에 제목·본문 전송 사실을 안내하고 사용자가 취소하면 번역을 시작하지 않습니다. 전송된 정보의 처리·보관·해외 서버 처리는 Google의 <a href="https://policies.google.com/privacy">개인정보처리방침</a>과 <a href="https://policies.google.com/technologies/retention">정보 보관 안내</a>를 따릅니다. 개발자는 번역 본문을 중계하거나 저장하는 서버를 운영하지 않습니다. 이미 Google로 전송된 정보를 기기에서 책을 삭제하는 것만으로 원격 삭제할 수는 없습니다.</p>
+<h3>Google ML Kit 기기 내 번역 및 언어 감지</h3>
+<p>ML Kit 방식을 사용하는 번역과 언어 감지의 입력 본문 및 결과는 기기에서 처리되며, ML Kit는 해당 입력과 결과를 Google 서버로 전송하지 않습니다. 언어팩 다운로드·모델 업데이트 등에는 Google 서버 연결이 필요합니다. ML Kit는 성능·사용량 측정 정보를 Google로 전송하며, Google은 API 유지·개선, 문제 해결 및 오용 방지 등에 사용합니다. 이는 개발자가 책 본문을 수집하는 것과는 별개의 SDK 처리입니다.</p>
 <p>자세한 내용: <a href="https://developers.google.com/ml-kit/terms">ML Kit 이용약관 및 개인정보 안내</a>, <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>.</p>
 
+<h3>외부 AI로 책 만들기와 클립보드</h3>
+<p>‘AI 책 만들기’는 사용자가 입력한 책 제목, 카테고리, 챕터 수·제목·구성 지시를 파일 규격과 함께 요청문으로 만들고, 사용자가 복사 버튼을 누르면 기기의 클립보드에 기록합니다. Compi.는 이 동작만으로 AI 제공자에게 요청문이나 서재를 전송하지 않으며, 외부 AI 계정에 로그인하거나 그 계정의 대화 기록을 읽지 않습니다.</p>
+<p>사용자가 요청문이나 대화를 ChatGPT 등 외부 AI에 붙여 넣거나 파일을 업로드하면 그 제공자가 해당 내용을 처리합니다. 사용자가 선택한 서비스의 개인정보처리방침, 계정·학습 사용 설정, 보관·삭제 및 국외 처리 기준이 적용됩니다. Compi.는 외부 AI의 보관 기간이나 학습 사용 여부를 대신 결정하지 않습니다. 클립보드는 운영체제나 사용자가 이용하는 다른 앱에서 처리될 수 있으므로 민감한 내용을 넣기 전에 확인하고 필요하면 복사 내용을 지우세요. 생성된 <code>.compi</code>를 가져오면 본문·이미지·번역·필기·메모 등 파일에 포함된 데이터가 로컬 서재에 저장됩니다.</p>
 <h3>Google AdMob 보상광고</h3>
 <p>앱의 보상광고는 Google AdMob(Google Mobile Ads SDK)을 사용합니다. 광고 이용 시 Google은 광고 제공·성과 분석·부정 이용 방지를 위해 IP 주소(IP 기반 대략적 위치 추정 포함), 앱 실행·탭·광고 및 영상 조회 등 상호작용 정보, 오류 로그·실행 시간 등 진단 정보, Android 광고 ID·앱 세트 ID 및 적용 가능한 기기·계정 식별자를 수집·공유할 수 있습니다. 실제 처리 항목은 SDK 버전과 설정, 동의 상태에 따라 달라집니다. 이 SDK의 데이터 전송에는 TLS 암호화를 사용합니다.</p>
 <p>처리 주체는 Google이며 보관 기간과 처리 국가 등은 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>을 따릅니다. Google은 해당 방침에 따라 해외 서버에서도 정보를 처리할 수 있습니다. 상세 항목은 <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google Mobile Ads SDK 데이터 공개 안내</a>, 광고 관련 정보는 <a href="https://policies.google.com/technologies/ads">Google 광고 정책 안내</a>에서 확인할 수 있습니다. 광고 요청 전에 Google UMP를 통해 동의 필요 여부와 광고 요청 가능 여부를 확인하고, 필요한 경우 동의 화면을 표시합니다. 개인정보 선택 변경 화면이 필요한 경우 앱 설정의 ‘광고 개인정보 설정’에서 열 수 있습니다. 다른 광고 네트워크나 미디에이션을 추가하면 제공 업체와 추가 처리를 사전에 갱신합니다.</p>
 <p>개발자는 책 본문, 메모, 표지 사진을 광고 타기팅을 위해 제공하지 않습니다. 광고 제거 상품의 적용 범위는 구매 전 상품 설명에 표시합니다. 광고 제거는 외부 웹페이지·영상 제공자의 자체 광고까지 제거한다는 의미가 아닙니다. 기기 광고 식별자 관리는 Android 설정에서 할 수 있으며, 식별자 삭제만으로 모든 광고 통신이 중단되는 것은 아닙니다.</p>
 <h3>Google Play 인앱결제</h3>
-<p>Google Play에서 Compi. Pro를 일회성 구매하는 경우 다음과 같이 정보를 처리합니다. 자동 갱신 구독이 아닙니다. 결제 시 Google이 결제 수단과 거래 정보를 처리하며, 개발자는 전체 카드 번호나 결제 수단 비밀번호를 직접 수집하지 않습니다. 앱은 구매 확인, 권한 부여·복원, 환불·취소 반영 및 문의 대응을 위해 상품 ID, 구매 토큰, 거래·주문 식별 정보, 구매 시각과 상태 및 이용 권한 정보를 처리할 수 있습니다. 앱 자체 로그인과 별도로 구매에는 Google Play 계정이 사용됩니다.</p>
+<p>앱에서 구매 기능과 상품이 제공되어 Google Play에서 Compi. Pro를 일회성 구매하는 경우 다음과 같이 정보를 처리합니다. 자동 갱신 구독이 아닙니다. 결제 시 Google이 결제 수단과 거래 정보를 처리하며, 개발자는 전체 카드 번호나 결제 수단 비밀번호를 직접 수집하지 않습니다. 앱은 구매 확인, 권한 부여·복원, 환불·취소 반영 및 문의 대응을 위해 상품 ID, 구매 토큰, 거래·주문 식별 정보, 구매 시각과 상태 및 이용 권한 정보를 처리할 수 있습니다. 앱 자체 로그인과 별도로 구매에는 Google Play 계정이 사용됩니다.</p>
 <p>구매 권한 확인·복원에는 Google Play와 통신이 필요할 수 있습니다. 구매 관련 정보는 권한 유지와 문의 처리에 필요한 동안 처리하며, 거래 기록은 Google의 정책과 적용 법령에 따라 보관될 수 있습니다. 개발자 서버를 통한 구매 검증 등 추가 처리를 도입하면 실제 수신자·저장 위치·보관 기준을 기능 제공 전에 안내합니다. 자세한 내용은 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a> 및 <a href="/compi/terms/">Compi. 서비스 약관</a>을 확인하세요.</p>
 
 <p>광고 완료 여부는 추가 책 저장 허용을 위해 기기에서 처리합니다. 무료 이용 한도 적용에는 기기에 저장된 책·챕터 수를 사용하며, 이를 위해 서재 본문을 개발자 서버에 전송하지 않습니다.</p>
 <h2>3. 저장, 보유 및 삭제</h2>
-<p>서재 데이터와 설정은 앱의 기기 내 저장소에 보관하며 사용자가 삭제하거나 앱 데이터를 지울 때까지 유지됩니다. 책은 서재의 삭제 기능으로 삭제할 수 있고, 언어팩은 앱 설정에서 관리할 수 있습니다. Android 설정에서 앱 저장공간의 데이터를 삭제하거나 앱을 제거하면 기기의 앱 데이터가 삭제됩니다. 운영체제·기기 설정에 따라 시스템 백업·복원에 앱 데이터가 포함될 수 있으며, 해당 백업은 사용자의 기기·백업 서비스 설정에서 관리합니다.</p>
-<p>사용자가 내보낸 <code>.compi</code> 파일과 기타 내보내기 파일은 앱 밖의 선택한 저장 위치에 남을 수 있습니다. 앱에서 책을 삭제하거나 앱을 제거해도 이 파일은 자동 삭제되지 않으므로 해당 위치에서 직접 삭제해야 합니다. 사용자가 클라우드 저장 위치를 선택하면 해당 서비스의 정책이 적용됩니다.</p>
+<p>서재 데이터와 설정, 번역 중간 작업·원문과 번역 응답 캐시는 앱의 기기 내 저장소에 보관하며 사용자가 삭제하거나 앱 데이터를 지울 때까지 유지됩니다. 책은 서재의 삭제 기능으로, 남아 있는 번역 초안은 ‘이어서 만들기’ 안내의 삭제 기능으로 삭제할 수 있고, 언어팩은 앱 설정에서 관리할 수 있습니다. 저장된 책 삭제와 임시 작업 삭제는 별개이므로 해당 작업이 남아 있으면 함께 정리하세요. 다른 책에서 복사한 챕터는 대상 책의 독립된 사본으로 저장되며 원본 책을 삭제해도 사본은 자동 삭제되지 않습니다. Android 설정에서 앱 저장공간의 데이터를 삭제하거나 앱을 제거하면 기기의 앱 데이터가 삭제됩니다. 운영체제·기기 설정에 따라 시스템 백업·복원에 앱 데이터가 포함될 수 있으며, 해당 백업은 사용자의 기기·백업 서비스 설정에서 관리합니다.</p>
+<p>사용자가 내보낸 <code>.compi</code> 파일과 기타 내보내기 파일은 앱 밖의 선택한 저장 위치에 남을 수 있습니다. 앱에서 책을 삭제하거나 앱을 제거해도 이 파일은 자동 삭제되지 않으므로 해당 위치에서 직접 삭제해야 합니다. 사용자가 클라우드 저장 위치를 선택하면 해당 서비스의 정책이 적용됩니다. 파일은 본문뿐 아니라 필기·개인 메모·사진 등을 포함할 수 있으며, 앱이 별도의 파일 비밀번호 암호화를 제공하는 것은 아닙니다. 접근 권한이 있는 사람이 내용을 읽을 수 있으므로 내보내기·전달 대상을 확인하세요.</p>
 
 <h2>4. 제공, 판매 및 사용자 선택</h2>
 <p>개발자는 사용자의 서재 데이터를 판매하거나 광고 목적으로 제공하지 않습니다. 사용자가 요청한 웹 접속, Google SDK 통신, 파일 내보내기 및 외부 앱으로 열기 과정에서는 위에서 설명한 정보 처리가 발생할 수 있습니다. 사용자는 이러한 기능을 사용하지 않거나 기기 설정에서 관련 권한을 관리할 수 있습니다. 선택한 기능에 필요한 접근을 허용하지 않으면 해당 기능이 제한될 수 있습니다.</p>
 
-<h2>5. 문의 정보와 권리 행사</h2>
-<p>개인정보 관련 문의, 열람·정정·삭제 등 요청은 아래 연락처로 보내 주세요. 개발자는 기기에만 저장된 서재를 원격으로 열람하거나 삭제할 수 없으므로 앱 또는 기기에서 처리하는 방법을 안내합니다. 이메일 문의 시 이메일 주소와 사용자가 제공한 문의 내용을 답변과 문제 해결에 필요한 기간 동안 처리하며, 목적이 달성되면 삭제합니다. 법령상 보관이 필요한 경우에는 해당 기간을 따릅니다. 문의에 책 본문이나 민감한 정보를 첨부할 필요는 없습니다.</p>
+<h3>국외 서비스 처리와 보유 기준</h3>
+<p>웹 번역, ML Kit 모델·측정 정보, AdMob·UMP, Google Play 및 외부 웹·영상 서비스는 Google 등 각 서비스 제공자가 운영하며, 제공자의 정책에 따라 미국을 포함한 이용자 거주국 외 지역에서 처리될 수 있습니다. 외부 AI 전송은 사용자가 해당 앱·웹사이트에서 직접 수행합니다. Compi.가 외부 제공자의 정확한 처리 국가나 자체 보관 기간을 지정하는 것은 아닙니다. 각 기능의 수신자, 전송 정보·목적 및 보관 관련 안내는 위 항목과 연결된 제공자 정책에서 확인할 수 있습니다. 법령상 별도 고지나 동의가 필요한 처리는 해당 절차를 따라야 하며, 이 방침 자체가 그러한 동의를 대신하지 않습니다.</p>
+<h2>5. 접근 권한과 정보 보호</h2>
+<p>파일·폴더 및 사진은 운영체제의 선택창에서 허용한 범위로 접근합니다. 기기 설정 또는 해당 선택창에서 접근 권한을 관리할 수 있고, 권한을 해제하면 기존 위치의 파일을 다시 읽지 못할 수 있습니다. 번역 진행 알림을 위한 알림 권한은 기기 설정에서 변경할 수 있습니다. Android 번역 작업은 화면 전환 중 진행을 유지하기 위해 포그라운드 서비스와 화면 꺼짐 중 작업을 위한 일시적 wake lock을 사용할 수 있으며, 알림에서 중지할 수 있습니다. 알림 권한은 책 본문이나 서재를 전송할 권한을 의미하지 않습니다.</p>
+<p>개발자는 기능에 필요한 범위의 접근과 데이터 처리를 사용합니다. Google SDK 및 번역 서비스의 네트워크 보호 방식은 각 제공자의 안내를 따르며, 단말 분실·공유 기기·외부 내보내기 파일의 접근은 사용자의 기기 및 저장 위치 설정에도 영향을 받습니다.</p>
+<h2>6. 문의 정보와 권리 행사</h2>
+<p>개인정보 관련 문의, 열람·정정·삭제 등 요청은 아래 연락처로 보내 주세요. 개발자는 기기에만 저장된 서재를 원격으로 열람하거나 삭제할 수 없으므로 앱 또는 기기에서 처리하는 방법을 안내합니다. 이메일 문의 시 이메일 주소와 사용자가 제공한 문의 내용을 답변과 문제 해결 목적으로 처리하며, 문의 처리가 끝나 보관 목적이 달성되면 지체 없이 삭제합니다. 미해결 분쟁 처리를 위해 필요한 기록은 그 목적에 필요한 동안 보관합니다. 법령상 보관이 필요한 경우에는 해당 기간을 따릅니다. 문의에 책 본문이나 민감한 정보를 첨부할 필요는 없습니다.</p>
 <p>개인정보 관련 담당: UFORIDER<br>이메일: <a href="mailto:uforider81@gmail.com">uforider81@gmail.com</a></p>
 
-<h2>6. 방침 변경</h2>
+<p>정보주체와 법정대리인은 적용 법령에 따라 열람·정정·삭제·처리정지 및 동의 철회에 관한 문의를 할 수 있습니다. 문의 대응에는 필요한 최소한의 본인 확인을 요청할 수 있으며, 법령상 제한이나 개발자가 보유하지 않는 정보에 관한 요청은 그 사유와 가능한 처리 방법을 안내합니다. 외부 서비스가 직접 보유하는 정보의 권리 행사는 해당 제공자의 절차를 따릅니다.</p>
+<h2>7. 방침 변경</h2>
 <p>앱 기능이나 정보 처리 방식이 변경되면 이 페이지를 갱신하고 시행일을 표시합니다. 중요한 변경 사항은 필요한 경우 앱 등으로 추가 안내합니다.</p>
 
 <hr>
 <section lang="en" id="english">
 <h1>Compi. Privacy Policy</h1>
-<p class="date">Effective and last updated: December 4, 2026</p>
+<p class="date">Effective and last updated: December 5, 2026</p>
 <p>UFORIDER (“the developer”) provides Compi., an Android app with package name <code>com.uforider.compi</code>. This policy describes the information the app processes and your choices.</p>
 
 <h2>1. Information processed by the app</h2>
-<p>The app stores your book titles, editor names, categories, source URLs and attribution, imported or written content, images, translations, notes, covers and editing settings on your device to create, edit, read and export books. It also stores library and reading preferences, such as favorites, reading position and zoom. Your device language determines the interface and default translation language. Files and cover photos are imported when you select them.</p>
+<p>The app stores your book titles, editor names, categories, source URLs and attribution, imported or written content, images, translations, typed and sticky notes, pen/highlighter strokes and coordinates, covers and editing settings on your device to create, edit, read and export books. It also stores library and reading preferences, such as favorites, reading position and zoom. Your device language determines the interface and default translation language. Book files and cover, body and note photos are imported when you select them. The file browser remembers the names, document URIs and access grants for files or folders you authorize, on your device, to list and reopen them. It does not automatically collect every file on your device.</p>
 <p>The app does not provide its own account registration or developer-operated cloud sync. This policy also covers information processed when using Google AdMob rewarded ads or purchasing Compi. Pro through Google Play. The developer does not operate a server that collects or stores your library.</p>
 
 <h2>2. External connections and services</h2>
 <p>Importing websites, displaying remote images, loading online videos or opening source links may connect directly to external providers. Those providers may receive your IP address, requested URL, request time, and browser or device-related request information. Reading content containing remote images may also make network requests.</p>
 <p>Online videos load when you choose to load them. YouTube, Vimeo, Kakao TV and other video hosts apply their own policies. Embedded players or external browsers may use provider cookies or storage. The app does not import existing browser login cookies or credentials to collect website content.</p>
-<p><strong>Google ML Kit:</strong> translation and language identification process input text and results on your device. ML Kit does not send that input or output to Google servers. Downloading language models and receiving updates requires Google connections. ML Kit sends API performance and utilization metrics to Google for maintenance, improvement, troubleshooting and misuse prevention. See <a href="https://developers.google.com/ml-kit/terms">ML Kit Terms &amp; Privacy</a> and <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</p>
+<h3>Google web translation</h3>
+<p>If you select Google web translation and accept the transmission notice, text from the book/chapter titles and body, together with language settings, is sent directly to Google's translation server (<code>translate.googleapis.com</code>). Google also receives network information such as your IP address. Requests use HTTPS and may include text in URL parameters, which may be present in the receiving service's request records. Check for personal, sensitive or confidential information before sending content.</p>
+<p>This is separate from on-device translation and requires internet access. Cancelling the pre-translation notice prevents the job from starting. Google handles submitted information, retention and international processing under its <a href="https://policies.google.com/privacy">Privacy Policy</a> and <a href="https://policies.google.com/technologies/retention">retention information</a>. The developer does not operate a translation proxy or a server storing submitted book text. Deleting a local book does not remotely delete information already submitted to Google.</p>
+<p><strong>Google ML Kit on-device mode:</strong> in ML Kit mode, translation and language identification process input text and results on your device. ML Kit does not send that input or output to Google servers. Downloading language models and receiving updates requires Google connections. ML Kit sends API performance and utilization metrics to Google for maintenance, improvement, troubleshooting and misuse prevention. See <a href="https://developers.google.com/ml-kit/terms">ML Kit Terms &amp; Privacy</a> and <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</p>
 
+<h3>External AI and the clipboard</h3>
+<p>AI book creation builds a prompt from the title, category, chapter count, chapter titles and instructions you enter, plus the file format. Selecting Copy writes it to the device clipboard. That action does not transmit your prompt or library to an AI provider, sign in to an external AI account, or read its conversation history.</p>
+<p>If you paste prompts or conversations into an external AI such as ChatGPT, or upload files there, that provider processes them under its own privacy, account, training-use, retention, deletion and international-processing rules. Compi. does not set those rules. The operating system or other apps you use may process clipboard contents; review sensitive information and clear copied content when appropriate. Importing an AI-created <code>.compi</code> stores the content, images, translations, annotations and notes it contains in your local library.</p>
 <h3>Google AdMob rewarded ads</h3>
 <p>Rewarded ads use Google AdMob (Google Mobile Ads SDK). When ads are used, Google may collect and share IP addresses (including for approximate location estimation), app launches, taps, ad/video views and other interactions, diagnostics such as crash logs and launch time, Android advertising IDs, app set IDs and applicable device/account identifiers for advertising, analytics and fraud prevention. Actual processing depends on SDK version, configuration and consent status. The SDK uses TLS encryption in transit.</p>
 <p>Google processes this information under <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>, which explains retention and international processing, including processing on servers outside your country. See the <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google Mobile Ads SDK data disclosure</a> and <a href="https://policies.google.com/technologies/ads">Google advertising information</a>. Before requesting ads, the app uses Google UMP to check consent requirements and whether ads may be requested, and displays a consent form when needed. When a privacy options entry point is required, it is available through 'Ad privacy settings' in app settings. Additional networks or mediation partners will be disclosed before introduction.</p>
 <p>The developer does not provide book text, notes or cover photos for ad targeting. The purchase description will explain the scope of ad removal. It does not remove ads served within external websites or videos. Android settings provide advertising ID controls; deleting an ID does not stop all advertising communications.</p>
 <h3>Google Play in-app purchases</h3>
-<p>When you make a one-time purchase of Compi. Pro through Google Play, information is processed as described below. This is not an auto-renewing subscription. Google processes payment methods and transactions. The developer does not directly collect full card numbers or payment credentials. The app may process product IDs, purchase tokens, transaction/order identifiers, purchase time and status, and entitlement records to verify purchases, grant and restore access, reflect refunds or cancellations and handle support. A Google Play account is used for purchases even though the app has no separate login.</p>
+<p>Where purchasing and the product are available in the app, when you make a one-time purchase of Compi. Pro through Google Play, information is processed as described below. This is not an auto-renewing subscription. Google processes payment methods and transactions. The developer does not directly collect full card numbers or payment credentials. The app may process product IDs, purchase tokens, transaction/order identifiers, purchase time and status, and entitlement records to verify purchases, grant and restore access, reflect refunds or cancellations and handle support. A Google Play account is used for purchases even though the app has no separate login.</p>
 <p>Verification and restoration may require a connection to Google Play. Purchase-related information is processed as needed to maintain entitlements and handle support; transaction records may be retained under Google's policies and applicable law. If developer-server verification or other additional processing is introduced, recipients, storage locations and retention rules will be disclosed before that functionality is enabled. See <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a> and the <a href="/compi/terms/">Compi. Terms of Service</a>.</p>
 
 <p>Reward completion is processed on your device to allow an additional book to be saved. Free limits use the book and chapter counts stored on your device; library text is not sent to a developer server for this purpose.</p>
 <h2>3. Storage, retention and deletion</h2>
-<p>Library data and settings remain in the app’s local storage until you delete them or clear app data. You can delete books in the library and manage language packs in settings. Clearing app storage in Android settings or uninstalling the app removes local app data. Depending on your operating system and device settings, system backup and restore may include app data; manage those copies through your device or backup provider.</p>
-<p>Exported <code>.compi</code> and other files can remain outside the app. Deleting a book or uninstalling the app does not automatically delete exported files. Delete those files from their saved locations. If you choose a cloud-backed destination, that provider’s policy applies.</p>
+<p>Library data, settings, translation drafts and cached source text/translation responses remain in the app’s local storage until you delete them or clear app data. You can delete books in the library, delete retained translation drafts from the resume-work notice, and manage language packs in settings. A saved book and a pending draft are separate copies and may need separate deletion. Chapters imported from another book are independent copies; deleting their source book does not delete them. Clearing app storage in Android settings or uninstalling the app removes local app data. Depending on your operating system and device settings, system backup and restore may include app data; manage those copies through your device or backup provider.</p>
+<p>Exported <code>.compi</code> and other files can remain outside the app. Deleting a book or uninstalling the app does not automatically delete exported files. Delete those files from their saved locations. If you choose a cloud-backed destination, that provider’s policy applies. Exports may include personal notes, handwriting and photos. The app does not add password-based file encryption, so someone with access to an exported file may read its contents.</p>
 
 <h2>4. Sharing and choices</h2>
 <p>The developer does not sell your library data or provide it for advertising. Requested website access, Google SDK communications, exports and opening content in other apps may involve the processing described above. You can avoid optional features and manage applicable permissions in device settings. Denying access needed by a feature may limit that feature.</p>
 
-<h2>5. Contact and privacy requests</h2>
-<p>For privacy questions or access, correction or deletion requests, contact UFORIDER at <a href="mailto:uforider81@gmail.com">uforider81@gmail.com</a>. The developer cannot remotely access or delete a library stored only on your device, but can explain local deletion steps. If you email support, your email address and the information you send are processed for responding and resolving the issue, and deleted when no longer needed unless retention is legally required. You do not need to send book content or sensitive information.</p>
+<h3>International processing and retention</h3>
+<p>Google and other providers operate web translation, ML Kit model/metrics services, AdMob/UMP, Google Play, websites and video services. Their policies may provide for processing outside your country, including in the United States. You submit information to an external AI yourself through that service. Compi. does not select every provider processing country or retention period. Recipients, data, purposes and retention information are explained above and in the linked provider policies. This policy does not replace separate notices or consent where required by applicable law.</p>
+<h2>5. Permissions and security</h2>
+<p>Files, folders and photos are accessed through operating-system selections and grants. You can manage grants through device settings or the system picker; revocation may prevent reopening a file. Notification permission for translation progress can be changed in device settings. Android translation may use a foreground service and a temporary wake lock to continue work while switching screens or while the screen is off, and may be stopped from its notification. Notification permission is not permission to transmit your library.</p>
+<p>The developer uses access and processing needed for the described features. Network protections for Google SDKs and translation follow provider documentation; device loss, shared devices and exported-file access also depend on device and storage settings.</p>
+<h2>6. Contact and privacy requests</h2>
+<p>For privacy questions or access, correction or deletion requests, contact UFORIDER at <a href="mailto:uforider81@gmail.com">uforider81@gmail.com</a>. The developer cannot remotely access or delete a library stored only on your device, but can explain local deletion steps. If you email support, your email address and the information you send are processed for responding and resolving the issue, and deleted without undue delay when the support purpose is fulfilled. Records necessary for an unresolved dispute are kept only as needed for that purpose, and legally required records for the applicable period. You do not need to send book content or sensitive information.</p>
 
-<h2>6. Changes</h2>
+<p>Individuals and legal representatives may request access, correction, deletion, restriction or withdrawal of consent as applicable. We may request minimal information needed to verify a request. If a request is legally restricted or concerns data the developer does not hold, we explain the limitation and available steps. Rights concerning information held directly by an external provider should be exercised through that provider.</p>
+<h2>7. Changes</h2>
 <p>This page and its effective date will be updated when app features or information processing change. Material changes will receive additional notice, such as in the app, where appropriate.</p>
 </section>
 </main></body></html>
